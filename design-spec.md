@@ -272,9 +272,9 @@ Triggered by the gear icon in the header.
 
 - **Position:** Bottom of the page, full width, 48px height.
 - **Background:** `#0A0A0A` with top border 1px `#262626`.
-- **Copy:** "Want this tool for your brand? info@agenticsis.top -- we build AI-powered tools for your business."
+- **Copy:** "Want this tool for your brand? info@agenticsis.ch -- we build AI-powered tools for your business."
 - **Style:** Inter 400, 13px, `#A3A3A3`, centered.
-- **Link:** `info@agenticsis.top` is a `mailto:info@agenticsis.top` link, `#8b5cf6` color, underline on hover.
+- **Link:** `info@agenticsis.ch` is a `mailto:info@agenticsis.ch` link, `#8b5cf6` color, underline on hover.
 
 ---
 
