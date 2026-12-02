@@ -50,4 +50,10 @@ React 19, TypeScript, Vite, Tailwind CSS, Remotion 4 (Player, transitions, shape
 
 Stable free tool. Issues are welcome; there is no feature roadmap.
 
+## License
+
+The code in this repository is licensed under [Apache-2.0](LICENSE). You may use, copy and change it.
+
+This tool depends on [Remotion](https://www.remotion.dev), which is not open source and has its own license: free for individuals and small companies, while larger companies need a Remotion company license. Check https://www.remotion.dev/license before commercial use.
+
 Built by Sofía Salazar Mora with Claude Code as pair programmer. A free tool by [Agenticsis](https://agenticsis.ch).
